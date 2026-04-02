@@ -1,0 +1,95 @@
+@import "tailwindcss";
+@import "@xyflow/react/dist/style.css";
+
+/* ─── dbSherpa · class-based dark mode ─────────────────────────────────── */
+@custom-variant dark (&:where(.dark, .dark *));
+
+/* ─── Design tokens ─────────────────────────────────────────────────────── */
+:root {
+  --bg-app:      #f8fafc;
+  --bg-panel:    #ffffff;
+  --bg-sidebar:  #f1f5f9;
+  --bg-canvas:   #f1f5f9;
+  --bg-input:    #f8fafc;
+  --bg-hover:    #e2e8f0;
+  --border:      #e2e8f0;
+  --border-md:   #cbd5e1;
+  --text-1:      #0f172a;
+  --text-2:      #475569;
+  --text-3:      #94a3b8;
+  --brand:       #2563eb;
+  --brand-light: #eff6ff;
+}
+
+.dark {
+  --bg-app:      #0b1120;
+  --bg-panel:    #111827;
+  --bg-sidebar:  #0f172a;
+  --bg-canvas:   #080e1a;
+  --bg-input:    #0f172a;
+  --bg-hover:    #1e293b;
+  --border:      #1e293b;
+  --border-md:   #2d3f55;
+  --text-1:      #f1f5f9;
+  --text-2:      #94a3b8;
+  --text-3:      #475569;
+  --brand:       #3b82f6;
+  --brand-light: #172554;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, 'Inter', 'Segoe UI', sans-serif;
+  background: var(--bg-canvas);
+  color: var(--text-1);
+}
+
+#root { width: 100%; height: 100vh; display: flex; flex-direction: column; }
+
+/* ─── ReactFlow canvas ──────────────────────────────────────────────────── */
+.react-flow__background { background: var(--bg-canvas) !important; }
+:root .react-flow__background pattern circle { fill: #94a3b8 !important; opacity: 0.2; }
+.dark  .react-flow__background pattern circle { fill: #1e3a5f !important; opacity: 0.8; }
+
+.react-flow__edge-path { stroke: var(--border-md); stroke-width: 1.5; }
+.react-flow__edge.selected .react-flow__edge-path { stroke: var(--brand); stroke-width: 2; }
+
+.react-flow__controls {
+  background: var(--bg-panel);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  box-shadow: 0 2px 12px rgba(0,0,0,0.1);
+}
+.react-flow__controls-button {
+  background: var(--bg-panel);
+  border-bottom-color: var(--border) !important;
+  color: var(--text-2); fill: var(--text-2);
+}
+.react-flow__controls-button:hover { background: var(--bg-hover); }
+
+.react-flow__minimap {
+  background: var(--bg-panel) !important;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+}
+.react-flow__minimap-mask { fill: rgba(15,23,42,0.15); }
+.dark .react-flow__minimap-mask { fill: rgba(8,14,26,0.5); }
+.react-flow__connection-path { stroke: var(--brand); }
+
+.react-flow__handle {
+  width: 10px; height: 10px;
+  border: 2px solid var(--border-md);
+  background: var(--bg-panel);
+}
+.react-flow__handle:hover { border-color: var(--brand); background: var(--brand); }
+
+/* ─── Scrollbars ────────────────────────────────────────────────────────── */
+::-webkit-scrollbar { width: 4px; height: 4px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb { background: var(--border-md); border-radius: 4px; }
+::-webkit-scrollbar-thumb:hover { background: var(--text-3); }
+
+/* ─── Transitions ───────────────────────────────────────────────────────── */
+*, *::before, *::after { transition: background-color 0.15s, border-color 0.15s; }

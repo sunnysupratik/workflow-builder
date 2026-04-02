@@ -1,0 +1,51 @@
+comm_id,trader_id,timestamp,channel,content_summary,flagged_keywords,counterparty
+COMM-0001,TRADER_001,2024-01-15T09:54:00,CHAT,Discussion about USD/JPY order execution,,CPTY-10
+COMM-0002,TRADER_003,2024-01-15T09:02:00,CHAT,Discussion about EUR/USD order execution,coordinate,CPTY-03
+COMM-0003,TRADER_002,2024-01-15T09:58:00,PHONE,Discussion about GBP/USD order execution,,CPTY-08
+COMM-0004,TRADER_002,2024-01-15T09:58:00,PHONE,Discussion about UST order execution,,CPTY-05
+COMM-0005,TRADER_003,2024-01-15T09:27:00,PHONE,Discussion about USD/JPY order execution,cancel,CPTY-05
+COMM-0006,TRADER_002,2024-01-15T09:55:00,PHONE,Discussion about GBP/USD order execution,,CPTY-05
+COMM-0007,TRADER_002,2024-01-15T09:02:00,CHAT,Discussion about USD/JPY order execution,,CPTY-03
+COMM-0008,TRADER_002,2024-01-15T09:56:00,CHAT,Discussion about USD/JPY order execution,cancel,CPTY-04
+COMM-0009,TRADER_002,2024-01-15T10:10:00,CHAT,Discussion about USD/JPY order execution,,CPTY-07
+COMM-0010,TRADER_002,2024-01-15T09:24:00,CHAT,Discussion about Gilt order execution,,CPTY-07
+COMM-0011,TRADER_002,2024-01-15T08:56:00,PHONE,Discussion about GBP/USD order execution,,CPTY-10
+COMM-0012,TRADER_003,2024-01-15T09:01:00,EMAIL,Discussion about GBP/USD order execution,front-run,CPTY-03
+COMM-0013,TRADER_001,2024-01-15T09:27:00,PHONE,Discussion about USD/JPY order execution,move price,CPTY-07
+COMM-0014,TRADER_003,2024-01-15T10:01:00,CHAT,Discussion about EUR/USD order execution,coordinate,CPTY-01
+COMM-0015,TRADER_001,2024-01-15T09:50:00,EMAIL,Discussion about Gilt order execution,layering,CPTY-06
+COMM-0016,TRADER_003,2024-01-15T09:28:00,EMAIL,Discussion about UST order execution,move price,CPTY-06
+COMM-0017,TRADER_001,2024-01-15T09:06:00,CHAT,Discussion about EUR/USD order execution,,CPTY-06
+COMM-0018,TRADER_002,2024-01-15T09:10:00,EMAIL,Discussion about UST order execution,move price,CPTY-04
+COMM-0019,TRADER_003,2024-01-15T08:58:00,CHAT,Discussion about GBP/USD order execution,,CPTY-06
+COMM-0020,TRADER_003,2024-01-15T09:00:00,CHAT,Discussion about UST order execution,,CPTY-03
+COMM-0021,TRADER_002,2024-01-15T09:52:00,EMAIL,Discussion about USD/JPY order execution,layering,CPTY-07
+COMM-0022,TRADER_002,2024-01-15T09:57:00,PHONE,Discussion about EUR/USD order execution,,CPTY-09
+COMM-0023,TRADER_003,2024-01-15T10:04:00,CHAT,Discussion about USD/JPY order execution,,CPTY-09
+COMM-0024,TRADER_002,2024-01-15T09:19:00,PHONE,Discussion about USD/JPY order execution,,CPTY-09
+COMM-0025,TRADER_003,2024-01-15T08:54:00,EMAIL,Discussion about GBP/USD order execution,,CPTY-07
+COMM-0026,TRADER_002,2024-01-15T09:20:00,EMAIL,Discussion about Gilt order execution,before client,CPTY-05
+COMM-0027,TRADER_001,2024-01-15T10:10:00,EMAIL,Discussion about GBP/USD order execution,,CPTY-03
+COMM-0028,TRADER_003,2024-01-15T09:57:00,EMAIL,Discussion about USD/JPY order execution,move price,CPTY-07
+COMM-0029,TRADER_002,2024-01-15T09:19:00,EMAIL,Discussion about Gilt order execution,,CPTY-01
+COMM-0030,TRADER_001,2024-01-15T08:53:00,PHONE,Discussion about Gilt order execution,,CPTY-05
+COMM-0031,TRADER_001,2024-01-15T08:53:00,PHONE,Discussion about Gilt order execution,cancel,CPTY-02
+COMM-0032,TRADER_003,2024-01-15T09:01:00,EMAIL,Discussion about EUR/USD order execution,move price,CPTY-04
+COMM-0033,TRADER_003,2024-01-15T10:03:00,PHONE,Discussion about Gilt order execution,cancel,CPTY-04
+COMM-0034,TRADER_003,2024-01-15T10:02:00,EMAIL,Discussion about UST order execution,,CPTY-02
+COMM-0035,TRADER_003,2024-01-15T09:04:00,EMAIL,Discussion about EUR/USD order execution,coordinate,CPTY-06
+COMM-0036,TRADER_003,2024-01-15T09:12:00,EMAIL,Discussion about GBP/USD order execution,,CPTY-01
+COMM-0037,TRADER_003,2024-01-15T10:08:00,CHAT,Discussion about EUR/USD order execution,,CPTY-10
+COMM-0038,TRADER_003,2024-01-15T08:57:00,PHONE,Discussion about GBP/USD order execution,,CPTY-09
+COMM-0039,TRADER_003,2024-01-15T09:49:00,CHAT,Discussion about UST order execution,,CPTY-01
+COMM-0040,TRADER_001,2024-01-15T09:10:00,CHAT,Discussion about USD/JPY order execution,,CPTY-05
+COMM-0041,TRADER_002,2024-01-15T10:08:00,EMAIL,Discussion about Gilt order execution,,CPTY-06
+COMM-0042,TRADER_001,2024-01-15T09:00:00,EMAIL,Discussion about Gilt order execution,coordinate,CPTY-10
+COMM-0043,TRADER_002,2024-01-15T09:20:00,PHONE,Discussion about Gilt order execution,,CPTY-05
+COMM-0044,TRADER_002,2024-01-15T09:07:00,EMAIL,Discussion about UST order execution,,CPTY-03
+COMM-0045,TRADER_001,2024-01-15T09:36:00,CHAT,Discussion about EUR/USD order execution,,CPTY-07
+COMM-0046,TRADER_002,2024-01-15T09:26:00,PHONE,Discussion about EUR/USD order execution,coordinate,CPTY-01
+COMM-0047,TRADER_001,2024-01-15T09:11:00,CHAT,Discussion about EUR/USD order execution,,CPTY-08
+COMM-0048,TRADER_001,2024-01-15T09:40:00,PHONE,Discussion about Gilt order execution,,CPTY-05
+COMM-0049,TRADER_001,2024-01-15T09:21:00,PHONE,Discussion about USD/JPY order execution,,CPTY-06
+COMM-0050,TRADER_001,2024-01-15T09:00:00,PHONE,Discussion about GBP/USD order execution,,CPTY-04

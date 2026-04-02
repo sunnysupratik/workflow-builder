@@ -1,0 +1,20 @@
+comm_id,entity_id,timestamp,channel,content,participants
+COM-001,SMITH_J,2024-01-15 08:40:00,CHAT,Huge client about to buy EUR/USD - get in now before they move it,SMITH_J;DEALER_1
+COM-002,SMITH_J,2024-01-15 08:44:00,CHAT,"Building position in EUR/USD, quiet",SMITH_J;DEALER_2
+COM-003,SMITH_J,2024-01-15 09:10:00,EMAIL,FX book update: long EUR/USD position on prop desk,SMITH_J;RISK
+COM-004,SMITH_J,2024-01-15 09:32:00,CHAT,"Sell it off now, client order came through as expected",SMITH_J;DEALER_1
+COM-005,SMITH_J,2024-01-15 09:45:00,CHAT,Clean P&L on that EUR/USD trade today,SMITH_J;MGMT
+COM-006,CHEN_W,2024-01-16 09:55:00,CHAT,GBP/USD big order coming from institutional side - buy quick,CHEN_W;DEALER_3
+COM-007,CHEN_W,2024-01-16 10:03:00,CHAT,Getting in now on GBP/USD before the move,CHEN_W;DEALER_4
+COM-008,CHEN_W,2024-01-16 10:40:00,CHAT,Sell off the position now while price is elevated,CHEN_W;DEALER_3
+COM-009,CHEN_W,2024-01-16 11:20:00,EMAIL,GBP prop book reconciliation - profitable session,CHEN_W;RISK
+COM-010,GARCIA_M,2024-01-17 13:10:00,CHAT,"EUR/JPY is going to move - buy now, client is lined up",GARCIA_M;DEALER_5
+COM-011,GARCIA_M,2024-01-17 13:14:00,CHAT,In position on EUR/JPY. Sell when client executes,GARCIA_M;DEALER_6
+COM-012,GARCIA_M,2024-01-17 14:20:00,CHAT,Sell it all off now - client just hit the market,GARCIA_M;DEALER_5
+COM-013,GARCIA_M,2024-01-17 14:35:00,EMAIL,EUR/JPY trade memo for compliance review,GARCIA_M;COMPLIANCE
+COM-014,PATEL_R,2024-01-18 09:05:00,EMAIL,Hedging corporate client USD/CHF exposure per mandate,PATEL_R;CORP_DESK
+COM-015,PATEL_R,2024-01-18 09:30:00,CHAT,"USD/CHF hedge partially executed, continuing",PATEL_R;RISK
+COM-016,PATEL_R,2024-01-18 10:00:00,EMAIL,Hedge complete - within approved limits,PATEL_R;COMPLIANCE
+COM-017,WILSON_T,2024-01-19 07:00:00,EMAIL,"Pre-market AUD/USD spreads are tight, standard MM session",WILSON_T;DESK
+COM-018,WILSON_T,2024-01-19 08:00:00,CHAT,"AUD/USD liquidity normal, no unusual client flows",WILSON_T;RISK
+COM-019,WILSON_T,2024-01-19 08:45:00,EMAIL,"Morning AUD/USD session closed flat, inventory neutral",WILSON_T;MGMT

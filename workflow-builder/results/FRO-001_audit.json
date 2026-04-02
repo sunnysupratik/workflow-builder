@@ -1,0 +1,36 @@
+{
+  "alert_id": "FRO-001",
+  "timestamp_utc": "2026-04-02T11:43:01Z",
+  "retention_years": 7,
+  "disposition": "ESCALATE",
+  "flag_count": 5,
+  "flags": {
+    "direction_match": true,
+    "fr_window_seconds": true,
+    "otr": false,
+    "cancel_latency_ms": false,
+    "price_favoured_trader": true,
+    "price_move_bps": false,
+    "pnl_bps": true,
+    "fresh_position": true,
+    "exemption_scope": false,
+    "active_investigation": false,
+    "fr_book_identified": false
+  },
+  "inputs_summary": {
+    "sc": [
+      "combined_summary",
+      "order_lifecycle_sentence",
+      "trade_metrics_sentence",
+      "market_summary",
+      "comms_summary"
+    ],
+    "f2": [
+      "initial_qty",
+      "total_filled",
+      "fill_rate",
+      "duration",
+      "status"
+    ]
+  }
+}
